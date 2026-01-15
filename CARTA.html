@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="CARTA.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <p>
+                            Você é o amor da minha vida. Em você eu encontro paz, força e 
+                            um sentimento que eu não consigo explicar, só sentir. Eu tenho a 
+                            certeza de uma coisa: é com você que eu vou casar. É com você que 
+                            eu escolhi dividir a vida, os sonhos e até os dias difíceis.
+                            É VOCÊ QUEM EU QUERO PRA TODA A MINHA VIDA!!!!
+                        </p>
+                        <strong>KAUÃ BARRETO.</strong>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        });
+    </script>
+</body>
+</html>
